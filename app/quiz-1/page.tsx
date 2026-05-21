@@ -25,12 +25,12 @@ export default function learnpage () {
 
                 </div>
 
-                <div className="flex justify-between">
+                <div className="flex justify-between items-center">
                     <button className="bg-blue-300 w-40 h-10 rounded-4xl text-s text-center">
                         Search flight
                     </button>
-                    <div className="bg-white justify-center gap-4 h-10 w-10 rounded-full-black">
-                        <img src="/heart.svg" className="h-8 w-8" />
+                    <div className="border border-black flex justify-center h-10 w-10 rounded-full items-center">
+                        <img src="/heart.svg" />
 
                     </div>
 
