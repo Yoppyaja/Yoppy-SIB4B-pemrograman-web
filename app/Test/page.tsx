@@ -1,7 +1,7 @@
 export default function learnpage () {
     return (
         <div className="bg-gray-600 h-screen flex gap-4 justify-center items-center">
-            <div className="bg-white h-90 w-80 flex gap-3 flex-col rounded-3xl p-4 text-black">
+            <div className="bg-white h-90 w-80 flex gap-3 flex-col rounded-2xl p-6 text-black">
 
                 <div className="flex justify-between">
                     <p className="text-1 font-bold">Client details</p>
